@@ -1,0 +1,5 @@
+{
+  "name": "昱昱的分镜生成器",
+  "description": "利用 Gemini 模型将文本剧本转化为可视化的动漫分镜。生成场景拆解和视觉化镜头，用于影视制作规划。",
+  "requestFramePermissions": []
+}
